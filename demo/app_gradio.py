@@ -12,8 +12,10 @@ from PIL import Image
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+_IMPROVED = BASE_DIR / "outputs" / "improved_resnet18.pt"
+_BASELINE = BASE_DIR / "outputs" / "baseline_resnet18.pt"
 DEFAULT_CKPT = Path(
-    os.environ.get("CKPT_PATH", BASE_DIR / "outputs" / "baseline_resnet18.pt")
+    os.environ.get("CKPT_PATH", _IMPROVED if _IMPROVED.exists() else _BASELINE)
 )
 EXAMPLES_DIR = Path(__file__).resolve().parent / "examples"
 
