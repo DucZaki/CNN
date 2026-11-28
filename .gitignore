@@ -1,0 +1,11 @@
+# Datasets (downloaded automatically when running notebook)
+data/
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
