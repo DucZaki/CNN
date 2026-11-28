@@ -1,0 +1,22 @@
+{
+  "SGD": {
+    "final_param_max_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "passed": true
+  },
+  "Momentum": {
+    "final_param_max_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "passed": true
+  },
+  "RMSProp": {
+    "final_param_max_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "passed": true
+  },
+  "Adam": {
+    "final_param_max_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "passed": true
+  }
+}
